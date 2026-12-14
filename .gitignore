@@ -1,0 +1,6 @@
+﻿__pycache__/
+*.py[cod]
+*.wal
+*.wal.tmp
+*.wal.lock
+.pytest_cache/
