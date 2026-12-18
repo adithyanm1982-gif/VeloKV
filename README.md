@@ -291,6 +291,11 @@ GitHub: [@adithyanm1982-gif](https://github.com/adithyanm1982-gif)
 
 ---
 
+## 📄 License
+
+This project is made available only for educational, research, and project purposes. All rights to the original work remain with the author.
+
+
 <div align="center">
   <sub>Built with pure Python 3.11+ • Engineered for speed, determinism, and crash recovery</sub>
 </div>
